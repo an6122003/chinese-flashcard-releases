@@ -1,4 +1,4 @@
-# Chinese Flashcard for Mac
+# ZiZi for Mac (Chinese Flashcard)
 
 Learn Chinese (HSK) with flashcards in your Mac's menu bar. For our team only.
 
